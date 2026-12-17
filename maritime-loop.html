@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>The Maritime Loop (Free Map) | Backpacks & Snax</title>
 <meta name="description" content="Our free 8-day Maritime Loop: Nova Scotia, Cape Breton, and New Brunswick from the Yarmouth ferry and back. Live Google map, day-by-day plan, stays, drive times, and Bay of Fundy tide tips.">
@@ -15,13 +15,43 @@
 <meta property="og:image" content="https://backpacksandsnax.shop/img/maritime-loop/slide-1-hero.jpg">
 <meta name="theme-color" content="#2A2329">
 <link rel="icon" type="image/png" href="img/01-trailhead-badge-320.png">
+<link rel="preload" href="/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Maritime Loop: 8 days through Nova Scotia, Cape Breton, and New Brunswick",
+  "image": "https://backpacksandsnax.shop/img/maritime-loop/slide-1-hero.jpg",
+  "datePublished": "2026-10-03",
+  "dateModified": "2026-12-16",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ben"
+    },
+    {
+      "@type": "Person",
+      "name": "Amy"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://backpacksandsnax.com/#org",
+    "name": "Backpacks & Snax",
+    "url": "https://backpacksandsnax.com/",
+    "logo": "https://backpacksandsnax.com/img/01-trailhead-badge-1080.png"
+  },
+  "mainEntityOfPage": "https://backpacksandsnax.shop/maritime-loop.html"
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="https://backpacksandsnax.com/"><img src="img/01-trailhead-badge-320.png" alt="" width="36" height="36">Backpacks &amp; Snax</a>
+    <a class="brand" href="https://backpacksandsnax.com/"><img src="img/01-trailhead-badge-72.png" alt="" width="36" height="36">Backpacks &amp; Snax</a>
     <nav aria-label="Main">
       <a href="/">Shop</a>
       <a href="https://backpacksandsnax.com/">Main site</a>
@@ -36,7 +66,7 @@
       <p class="eyebrow">Free trip map</p>
       <h1>The Maritime Loop</h1>
       <p class="stats">8 days &middot; 7 nights &middot; ~1,350 mi of driving</p>
-      <p>Nova Scotia, Cape Breton, and a corner of New Brunswick, starting and ending at the Yarmouth ferry. Wine country, the highest tides on Earth, the full Cabot Trail loop, Peggy's Cove, and a UNESCO-listed harbor town, with every stop, stay, and drive we actually did.</p>
+      <p>Nova Scotia, Cape Breton, and a corner of New Brunswick, starting and ending at the Yarmouth ferry. Wine country, the highest tides on Earth, the full Cabot Trail loop, Peggy's Cove, and a UNESCO-listed harbor town. Every stop, stay, and drive here comes from our own trip in July 2025.</p>
       <div class="buttons">
         <a class="btn btn-solid" href="/map/maritime-loop/">Open the live map</a>
         <a class="btn btn-line" href="img/maritime-loop/slide-1-hero.jpg" download="Backpacks-and-Snax-Maritime-Loop-field-map.jpg">Download the field map</a>
@@ -49,7 +79,7 @@
   <section class="dark">
     <div class="wrap">
       <div class="callout" style="color: var(--aubergine)">
-        <h3>Plan Hopewell Rocks around the tide, not the clock</h3>
+        <h2>Plan Hopewell Rocks around the tide, not the clock</h2>
         <p>The Bay of Fundy swings up to about 48 feet between low and high water. Walk the ocean floor at low tide, then come back at high tide and watch kayakers paddle over the same spot.</p>
         <p>The ocean floor is open only for a few hours around low tide, and the water comes back fast. Check the day's tide table, follow the posted times and park staff direction, and never head out on a rising tide. Want to be on the water yourself? Book a guided kayak tour. The park and its ocean floor access are seasonal, so check that it's open before you drive over.</p>
         <p>Tide times: <a href="https://www.nbparks.ca/en/parks/33/hopewell-rocks-provincial-park/26/tide-tables">NB Parks tide tables for Hopewell Rocks</a> or <a href="https://www.tides.gc.ca/">Fisheries and Oceans Canada</a>.</p>
@@ -63,7 +93,7 @@
       <h2>The route</h2>
       <p class="intro">Hotels and restaurants are where we stayed and ate, not sponsors. Drive times are rough, without stops. Gluten-free notes are our own experience in July 2025, not a certification, so tell your server about celiac and confirm how they prepare your food.</p>
       <ol class="days">
-        <li class="day">
+        <li class="day" id="day-1">
           <span class="when">Day 1</span>
           <div>
             <h3>The CAT ferry to Yarmouth, then Wolfville</h3>
@@ -72,16 +102,16 @@
             <span class="drive">Drive ~2 hrs 30 min</span>
           </div>
         </li>
-        <li class="day">
+        <li class="day" id="day-2">
           <span class="when">Day 2</span>
           <div>
             <h3>Grand Pré wine country, then Parrsboro</h3>
             <p class="stay">Stay: Gillespie House Inn, Parrsboro (2 nights)</p>
-            <p>Morning at the Wolfville Farmers' Market if it's running, then low tide at Evangeline Beach with Cape Blomidon across the water (check the tide, it comes back fast across the flats). Then Luckett Vineyards (the red phone booth), where we found really tasty gluten-free food, though as far as we know the kitchen isn't a dedicated gluten-free facility. Then Blue Beach, with fossils all through the shale cliffs: look, take photos, and leave the fossils where they are (Nova Scotia protects fossil sites, and disturbing or removing fossils can require a Heritage Research Permit), and stay back from the cliff base. Also close by: Tangled Garden, Domaine de Grand Pré, Benjamin Bridge, and Lightfoot &amp; Wolfville.</p>
+            <p>Morning at the Wolfville Farmers' Market if it's running, then low tide at Evangeline Beach with Cape Blomidon across the water (check the tide, it comes back fast across the flats). Then Luckett Vineyards (the red phone booth), where we ate well and stayed gluten free; as far as we know, the kitchen isn't a dedicated gluten-free facility. Then Blue Beach, with fossils all through the shale cliffs: look, take photos, and leave the fossils where they are (Nova Scotia protects fossil sites, and disturbing or removing fossils can require a Heritage Research Permit), and stay back from the cliff base. Also close by: Tangled Garden, Domaine de Grand Pré, Benjamin Bridge, and Lightfoot &amp; Wolfville.</p>
             <span class="drive">Drive ~2 hrs 30 min</span>
           </div>
         </li>
-        <li class="day">
+        <li class="day" id="day-3">
           <span class="when">Day 3</span>
           <div>
             <h3>Hopewell Rocks, New Brunswick</h3>
@@ -90,7 +120,7 @@
             <span class="drive">Drive ~2 hrs each way</span>
           </div>
         </li>
-        <li class="day">
+        <li class="day" id="day-4">
           <span class="when">Day 4</span>
           <div>
             <h3>Across to Cape Breton: Baddeck</h3>
@@ -99,16 +129,16 @@
             <span class="drive">Drive ~4 hrs</span>
           </div>
         </li>
-        <li class="day">
+        <li class="day" id="day-5">
           <span class="when">Day 5</span>
           <div>
             <h3>The Cabot Trail</h3>
             <p class="stay">Stay: The Telegraph House, Baddeck</p>
-            <p>The big one: the whole loop, clockwise from Baddeck through Margaree, Chéticamp, Pleasant Bay, Cape North, and Ingonish, then around St. Ann's Bay and back to Baddeck. Along the way: the Skyline Trail boardwalk, ice cream at Mr. Chicken in Chéticamp, and Ingonish Beach. Dinner back at the Telegraph House's Cable Room, where staff told us the kitchen is dedicated gluten-free and they knew celiac disease well. Fill up before the Highlands, expect patchy cell service, and watch for moose at dusk. No drones: Parks Canada doesn't allow recreational drone flying in national parks.</p>
+            <p>The big one: the whole loop, clockwise from Baddeck through Margaree, Chéticamp, Pleasant Bay, Cape North, and Ingonish, then around St. Ann's Bay and back to Baddeck. Along the way: the Skyline Trail boardwalk and Ingonish Beach. Dinner back at the Telegraph House's Cable Room, where staff told us the kitchen is dedicated gluten-free and they knew celiac disease well. Fill up before the Highlands, expect patchy cell service, and watch for moose at dusk. No drones: Parks Canada doesn't allow recreational drone flying in national parks.</p>
             <span class="drive">About 185 mi, a full day</span>
           </div>
         </li>
-        <li class="day">
+        <li class="day" id="day-6">
           <span class="when">Day 6</span>
           <div>
             <h3>Peggy's Cove, then Lunenburg</h3>
@@ -117,7 +147,7 @@
             <span class="drive">Drive ~5 hrs with the Peggy's Cove stop</span>
           </div>
         </li>
-        <li class="day">
+        <li class="day" id="day-7">
           <span class="when">Day 7</span>
           <div>
             <h3>Shelburne</h3>
@@ -126,7 +156,7 @@
             <span class="drive">Drive ~1 hr 30 min</span>
           </div>
         </li>
-        <li class="day">
+        <li class="day" id="day-8">
           <span class="when">Day 8</span>
           <div>
             <h3>Yarmouth and The CAT home</h3>
