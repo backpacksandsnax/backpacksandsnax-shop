@@ -1,0 +1,2425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sedona, the Grand Canyon, and Page: our 6-day Arizona loop</name>
+    <description>Our 6-day loop from Phoenix over Christmas: Sedona and Oak Creek, Walnut Canyon's cliff dwellings, two nights on the Grand Canyon's South Rim, Desert View Drive to Horseshoe Bend and Upper Antelope Canyon in Page, Sunset Crater, and Montezuma Castle on the way back to Phoenix. As driven in December 2023: 6 days, 5 nights, about 740 miles of driving. Turn on the day-by-day route lines to follow it one day at a time. Dress for winter at the canyon: the South Rim sits near 7,000 feet, and our mornings there started below freezing. Going offline? Google Maps doesn't show this map offline, and cell service is patchy between the parks. Download the KML from https://backpacksandsnax.shop/map/arizona/route.kml and open it in an offline map app like Organic Maps, OsmAnd, or Gaia GPS before you go (photos in the pins need a connection). This is our trip report, not professional guidance. Hiking near canyon rims and on icy trails carries real risk, and you are responsible for your own choices. Roads, trails, tours, hours, and park rules change, so check nps.gov/grca and the other parks' pages before you go. Trail safety notes: https://backpacksandsnax.com/trail-safety.html Photos: Backpacks &amp; Snax, all rights reserved. Route lines and pin locations (c) OpenStreetMap contributors, available under the Open Database License (openstreetmap.org/copyright). Routed with OSRM. More trips like this: https://www.instagram.com/backpacksandsnax</description>
+    <Style id="icon-1517-880E4F-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1517-880E4F-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1517-880E4F">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1517-880E4F-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1517-880E4F-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1603-006064-normal">
+      <IconStyle>
+        <color>ff646000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1603-006064-highlight">
+      <IconStyle>
+        <color>ff646000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1603-006064">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1603-006064-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1603-006064-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1603-0097A7-normal">
+      <IconStyle>
+        <color>ffa79700</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1603-0097A7-highlight">
+      <IconStyle>
+        <color>ffa79700</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1603-0097A7">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1603-0097A7-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1603-0097A7-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1684-006064-normal">
+      <IconStyle>
+        <color>ff646000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1684-006064-highlight">
+      <IconStyle>
+        <color>ff646000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1684-006064">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1684-006064-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1684-006064-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-DB4436-nodesc-normal">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-DB4436-nodesc-highlight">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-DB4436-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-DB4436-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-DB4436-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-E65100-normal">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-E65100-highlight">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-E65100">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-E65100-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-E65100-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="line-1267FF-5000-nodesc-normal">
+      <LineStyle>
+        <color>ffff6712</color>
+        <width>5</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-1267FF-5000-nodesc-highlight">
+      <LineStyle>
+        <color>ffff6712</color>
+        <width>7.5</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="line-1267FF-5000-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-1267FF-5000-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-1267FF-5000-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-photo-normal">
+      <IconStyle>
+        <color>ff2f5fd1</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-photo-highlight">
+      <IconStyle>
+        <color>ff2f5fd1</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-photo">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-photo-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-photo-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-gf-normal">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-gf-highlight">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-gf">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-gf-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-gf-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+
+    <Folder>
+      <name>Trip Stops</name>
+      <Placemark>
+        <name>Phoenix Sky Harbor Rental Car Center</name>
+        <description><![CDATA[Day 1: we flew into Phoenix and took the free PHX Sky Train to the Rental Car Center station to pick up the car.]]></description>
+        <styleUrl>#icon-1899-E65100</styleUrl>
+        <Point>
+          <coordinates>-112.0444,33.4308,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Amara Resort and Spa, Sedona</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d1-oakcreek-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d1-oakcreek-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d1-oakcreek-3.jpg" width="400" /><br><br>Day 1: our first night, in Uptown Sedona. Oak Creek runs right behind the resort, and we found a rope swing over the water at sunset.]]></description>
+        <styleUrl>#icon-1603-006064</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d1-oakcreek-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d1-oakcreek-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d1-oakcreek-3.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-111.7584,34.8697,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Oak Creek Vista</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d2-oakcreekvista-1.jpg" width="400" /><br><br>Day 2: the overlook at the top of Oak Creek Canyon on Highway 89A, looking back down the canyon toward Sedona. It's a pullout right off the highway.]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d2-oakcreekvista-1.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-111.7334,35.0292,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Walnut Canyon National Monument</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d2-walnut-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d2-walnut-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d2-walnut-3.jpg" width="400" /><br><br>Day 2: cliff dwellings tucked under the limestone ledges of a canyon just east of Flagstaff. From the rim we could see Humphreys Peak, the highest point in Arizona (the round photo is our phone held up to one side of our 20x binoculars).]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d2-walnut-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d2-walnut-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d2-walnut-3.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-111.5095,35.1716,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>El Tovar Hotel</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d2-eltovar-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d2-eltovar-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d3-sunrise-1.jpg" width="400" /><br><br>Day 2 and Day 3: two nights in the lodge on the South Rim, with Verkamp's Visitor Center next door and the Rim Trail out front. The lobby had its Christmas tree up. On Day 3 we were out before dawn to watch the sun come up over the canyon.]]></description>
+        <styleUrl>#icon-1603-006064</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d2-eltovar-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d2-eltovar-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d3-sunrise-1.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-112.1376,36.0574,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rim Trail at sunset</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d2-rimsunset-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d2-rimsunset-2.jpg" width="400" /><br><br>Day 2: we got to the rim in time for a sunset walk on the Rim Trail between El Tovar and the Bright Angel trailhead.]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d2-rimsunset-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d2-rimsunset-2.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-112.14,36.0575,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bright Angel Trail</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d3-brightangel-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d3-brightangel-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d3-brightangel-3.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d3-brightangel-4.jpg" width="400" /><br><br>Day 3, morning: down the top of the Bright Angel Trail and through the first tunnel cut into the rock. It was cold enough that Amy hiked the desert in a puffy coat, a hat, and a ski mask. In winter the upper trail can be icy, so check trail conditions with the park first, and remember that the climb back up is the hard part.]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d3-brightangel-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d3-brightangel-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d3-brightangel-3.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d3-brightangel-4.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-112.1436,36.0573,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rim Trail west to Trailview Overlook</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d3-rimtrail-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d3-rimtrail-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d3-rimtrail-3.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d3-rimtrail-4.jpg" width="400" /><br><br>Day 3, midday: west along the Rim Trail past Trailview Overlook, where you can look straight down on the Bright Angel switchbacks. Mule deer were grazing right beside the path.]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d3-rimtrail-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d3-rimtrail-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d3-rimtrail-3.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d3-rimtrail-4.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-112.1464,36.0621,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hermit Road overlooks</name>
+        <description><![CDATA[Day 3: Hermit Road runs 7 miles west of the village to a string of overlooks, including Powell Point, Hopi Point, Mohave Point, and The Abyss. Private cars can drive it only in December, January, and February; from March through November take the park's free Red Route shuttle, bike, or walk.]]></description>
+        <styleUrl>#icon-1684-006064</styleUrl>
+        <Point>
+          <coordinates>-112.1512,36.0732,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mather Point</name>
+        <description><![CDATA[South Rim: the big overlook by the main visitor center, on the Rim Trail east of the village.]]></description>
+        <styleUrl>#icon-1684-006064</styleUrl>
+        <Point>
+          <coordinates>-112.109,36.0617,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Yavapai Point</name>
+        <description><![CDATA[South Rim: the next overlook west of Mather Point on the Rim Trail, home of the Yavapai Geology Museum.]]></description>
+        <styleUrl>#icon-1684-006064</styleUrl>
+        <Point>
+          <coordinates>-112.1182,36.0666,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Through the binoculars from the rim</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d4-binoculars-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d4-binoculars-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d4-binoculars-3.jpg" width="400" /><br><br>Day 4, morning: one last look from the rim by El Tovar, through our 20x binoculars (a phone held up to one eyepiece). The hazy butte is Sumner Butte.]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d4-binoculars-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d4-binoculars-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d4-binoculars-3.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-112.1365,36.0585,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lipan Point</name>
+        <description><![CDATA[Day 4: a stop on Desert View Drive (Highway 64), the road east along the rim and out of the park toward Cameron.]]></description>
+        <styleUrl>#icon-1684-006064</styleUrl>
+        <Point>
+          <coordinates>-111.853,36.0331,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Desert View Watchtower</name>
+        <description><![CDATA[Day 4: the stone watchtower at the east end of Desert View Drive, about 23 miles from the village. It's the last big viewpoint before the East Entrance.]]></description>
+        <styleUrl>#icon-1684-006064</styleUrl>
+        <Point>
+          <coordinates>-111.8262,36.044,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Horseshoe Bend</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d4-horseshoe-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d4-horseshoe-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d4-horseshoe-3.jpg" width="400" /><br><br>Day 4, late afternoon: the Colorado River's horseshoe bend, a short walk from the parking lot off US 89 just south of Page. The lot charges its own fee, which park passes don't cover. There's a railing at the main viewpoint but not along most of the rim, so give the edge room.]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d4-horseshoe-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d4-horseshoe-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d4-horseshoe-3.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-111.5109,36.8809,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hyatt Place Page / Lake Powell</name>
+        <description><![CDATA[Day 4: our night in Page.]]></description>
+        <styleUrl>#icon-1603-006064</styleUrl>
+        <Point>
+          <coordinates>-111.4601,36.9256,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Glen Canyon Dam Overlook</name>
+        <description><![CDATA[Page: a two-minute walk from the parking lot to the canyon rim, looking down on Glen Canyon Dam and the Colorado River.]]></description>
+        <styleUrl>#icon-1684-006064</styleUrl>
+        <Point>
+          <coordinates>-111.4771,36.9236,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Upper Antelope Canyon</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d5-antelope-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d5-antelope-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d5-antelope-3.jpg" width="400" /><br><br>Day 5, late morning: the slot canyon east of Page on Highway 98. It's on Navajo land, and the only way in is a guided tour with a Navajo-authorized company, so book ahead. We went with Tse Bighanilini Tours and checked in at their office on Highway 98. Confirm which time zone your tour runs on: the Navajo Nation observes daylight saving time and the rest of Arizona doesn't, and phones near Page can pick up the wrong time from cell towers.]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d5-antelope-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d5-antelope-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d5-antelope-3.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-111.3747,36.8626,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sunset Crater Volcano National Monument</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d5-sunsetcrater-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d5-sunsetcrater-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d5-sunsetcrater-3.jpg" width="400" /><br><br>Day 5, late afternoon: the Lava Flow Trail loop at the base of the cinder cone, through black lava and ponderosa pines. The trail to the top has been closed since 1973, so you see the cone from below.]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d5-sunsetcrater-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d5-sunsetcrater-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d5-sunsetcrater-3.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-111.5134,35.3629,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Wilde Resort and Spa, Sedona</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d6-wilde-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d6-wilde-2.jpg" width="400" /><br><br>Day 5: back to Sedona for our last night in Arizona, in West Sedona, with red rocks out the window in the morning.]]></description>
+        <styleUrl>#icon-1603-006064</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d6-wilde-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d6-wilde-2.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-111.7991,34.8642,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Montezuma Castle National Monument</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d6-montezuma-1.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d6-montezuma-2.jpg" width="400" /><br><img src="https://backpacksandsnax.shop/map/arizona/photos/az-d6-montezuma-3.jpg" width="400" /><br><br>Day 6, midday: a five-story cliff dwelling set high in a limestone cliff above Beaver Creek, seen from a short, paved loop by the visitor center. An easy stop just off I-17 on the drive back to Phoenix.]]></description>
+        <styleUrl>#icon-photo</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d6-montezuma-1.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d6-montezuma-2.jpg https://backpacksandsnax.shop/map/arizona/photos/az-d6-montezuma-3.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-111.8367,34.6131,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Phoenix: flight out</name>
+        <description><![CDATA[Day 6: we returned the car at the Jackson Jet Center on the south side of Sky Harbor and flew to Los Angeles for New Year's.]]></description>
+        <styleUrl>#icon-1899-E65100</styleUrl>
+        <Point>
+          <coordinates>-112.0241,33.4262,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Where we ate</name>
+      <Placemark>
+        <name>Giving Tree Cafe, Phoenix</name>
+        <description><![CDATA[Day 1: lunch in Phoenix before the drive north. We picked it because it had gluten-free options and was open on Christmas Day.]]></description>
+        <styleUrl>#icon-gf</styleUrl>
+        <Point>
+          <coordinates>-112.0656,33.4703,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mariposa Latin Inspired Grill, Sedona</name>
+        <description><![CDATA[Day 1: Christmas dinner, up the hill on the west side of Uptown, with the red rocks going orange at sunset.]]></description>
+        <styleUrl>#icon-1517-880E4F</styleUrl>
+        <Point>
+          <coordinates>-111.7747,34.8663,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wildflower Bread Company, Sedona</name>
+        <description><![CDATA[Sedona: we ate here in Uptown, a short walk from the Amara.]]></description>
+        <styleUrl>#icon-1517-880E4F</styleUrl>
+        <Point>
+          <coordinates>-111.7621,34.8679,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Big John's Texas BBQ, Page</name>
+        <description><![CDATA[<img src="https://backpacksandsnax.shop/map/arizona/photos/az-d4-bigjohns-1.jpg" width="400" /><br><br>Day 4: dinner in Page.]]></description>
+        <styleUrl>#icon-1517-880E4F</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://backpacksandsnax.shop/map/arizona/photos/az-d4-bigjohns-1.jpg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-111.4556,36.9152,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Our drive, day by day</name>
+      <Placemark>
+        <name>Day 1: Phoenix to Sedona</name>
+        <description>About 131 mi: the airport, lunch in Phoenix, then north on I-17 and through Cottonwood to Sedona. Routed with OSRM on OpenStreetMap data (ODbL).</description>
+        <styleUrl>#line-1267FF-5000-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+-112.04432,33.43087,0
+-112.04393,33.43055,0
+-112.0427,33.43194,0
+-112.04187,33.43165,0
+-112.04283,33.43238,0
+-112.04329,33.43328,0
+-112.0433,33.4393,0
+-112.04301,33.44009,0
+-112.04135,33.4412,0
+-112.03665,33.44134,0
+-112.03638,33.45154,0
+-112.03704,33.45553,0
+-112.03701,33.45887,0
+-112.03751,33.4604,0
+-112.03877,33.46154,0
+-112.04103,33.46214,0
+-112.05853,33.46213,0
+-112.06465,33.46288,0
+-112.06495,33.46311,0
+-112.06503,33.46394,0
+-112.06512,33.47022,0
+-112.06561,33.47022,0
+-112.06512,33.47006,0
+-112.0651,33.46642,0
+-112.06532,33.46341,0
+-112.06572,33.46308,0
+-112.07382,33.46191,0
+-112.07823,33.46183,0
+-112.08343,33.46119,0
+-112.09177,33.46193,0
+-112.09849,33.46195,0
+-112.10639,33.4624,0
+-112.10764,33.46292,0
+-112.10861,33.46406,0
+-112.11045,33.46747,0
+-112.11261,33.47269,0
+-112.11304,33.47808,0
+-112.11285,33.4991,0
+-112.11223,33.51365,0
+-112.11232,33.55444,0
+-112.11314,33.55799,0
+-112.1164,33.56381,0
+-112.11725,33.56824,0
+-112.11689,33.57579,0
+-112.11641,33.62732,0
+-112.11238,33.67988,0
+-112.11238,33.6873,0
+-112.11365,33.69559,0
+-112.13705,33.80647,0
+-112.13871,33.81263,0
+-112.14357,33.8262,0
+-112.14457,33.83115,0
+-112.14464,33.83615,0
+-112.14338,33.84419,0
+-112.1433,33.84725,0
+-112.14714,33.88088,0
+-112.14744,33.8856,0
+-112.14729,33.89058,0
+-112.14516,33.91402,0
+-112.1435,33.92242,0
+-112.14024,33.93186,0
+-112.14002,33.93401,0
+-112.1405,33.93874,0
+-112.14033,33.94086,0
+-112.13789,33.94648,0
+-112.13634,33.95407,0
+-112.13406,33.95946,0
+-112.12806,33.96685,0
+-112.12722,33.9689,0
+-112.12692,33.97136,0
+-112.12745,33.97421,0
+-112.13299,33.98567,0
+-112.13357,33.98771,0
+-112.13388,33.99059,0
+-112.13414,34.00491,0
+-112.13491,34.009,0
+-112.13626,34.01221,0
+-112.13742,34.0141,0
+-112.14196,34.01922,0
+-112.14372,34.02168,0
+-112.1447,34.02373,0
+-112.14544,34.02658,0
+-112.14558,34.05563,0
+-112.14492,34.0585,0
+-112.13987,34.07324,0
+-112.1395,34.07565,0
+-112.14014,34.07909,0
+-112.1436,34.08494,0
+-112.14411,34.08647,0
+-112.14424,34.08812,0
+-112.14276,34.09385,0
+-112.14244,34.09846,0
+-112.1407,34.10136,0
+-112.14042,34.10272,0
+-112.14058,34.10372,0
+-112.14291,34.10915,0
+-112.14356,34.1125,0
+-112.1458,34.11653,0
+-112.14602,34.12324,0
+-112.14693,34.12473,0
+-112.1497,34.12725,0
+-112.15019,34.12908,0
+-112.14972,34.13068,0
+-112.14745,34.134,0
+-112.14589,34.13878,0
+-112.14144,34.14403,0
+-112.14073,34.14539,0
+-112.14061,34.14673,0
+-112.1418,34.14976,0
+-112.14182,34.1514,0
+-112.14103,34.15291,0
+-112.1388,34.15532,0
+-112.13823,34.15681,0
+-112.1376,34.1633,0
+-112.13233,34.18995,0
+-112.13109,34.19354,0
+-112.12979,34.19598,0
+-112.12723,34.19937,0
+-112.11338,34.21327,0
+-112.11159,34.21602,0
+-112.11063,34.21946,0
+-112.11244,34.25241,0
+-112.11109,34.26243,0
+-112.11105,34.26533,0
+-112.11144,34.26832,0
+-112.11279,34.27263,0
+-112.11454,34.27602,0
+-112.12304,34.28772,0
+-112.12365,34.28962,0
+-112.12401,34.2936,0
+-112.12709,34.29993,0
+-112.12771,34.30352,0
+-112.12695,34.30718,0
+-112.12496,34.31209,0
+-112.11813,34.34055,0
+-112.11726,34.34817,0
+-112.11693,34.36051,0
+-112.11607,34.36355,0
+-112.11506,34.3653,0
+-112.10652,34.37484,0
+-112.10241,34.37802,0
+-112.08875,34.38624,0
+-112.08478,34.38952,0
+-112.0824,34.39195,0
+-112.07296,34.40422,0
+-112.0716,34.40655,0
+-112.06911,34.41215,0
+-112.06487,34.41583,0
+-112.06292,34.41915,0
+-112.06184,34.42031,0
+-112.06029,34.42124,0
+-112.05857,34.42173,0
+-112.05276,34.42148,0
+-112.04912,34.42228,0
+-112.03939,34.42634,0
+-112.03648,34.42839,0
+-112.03406,34.4309,0
+-112.03222,34.43402,0
+-112.03126,34.4373,0
+-112.03006,34.45948,0
+-112.02947,34.46072,0
+-112.02517,34.46663,0
+-112.02005,34.47823,0
+-112.01715,34.48201,0
+-112.0109,34.48669,0
+-112.00841,34.4894,0
+-112.00341,34.49665,0
+-111.99984,34.50417,0
+-111.99704,34.5075,0
+-111.98062,34.52999,0
+-111.97886,34.5318,0
+-111.97624,34.53321,0
+-111.97359,34.5338,0
+-111.97121,34.53377,0
+-111.96571,34.53287,0
+-111.95956,34.53356,0
+-111.95702,34.53289,0
+-111.9522,34.52992,0
+-111.94908,34.52948,0
+-111.94314,34.53115,0
+-111.93787,34.53438,0
+-111.93103,34.53541,0
+-111.92545,34.53742,0
+-111.92296,34.53756,0
+-111.91892,34.53671,0
+-111.9118,34.53802,0
+-111.90877,34.53959,0
+-111.90746,34.54081,0
+-111.90597,34.54324,0
+-111.90566,34.54493,0
+-111.90543,34.55428,0
+-111.90513,34.55546,0
+-111.90328,34.55911,0
+-111.87828,34.55644,0
+-111.87732,34.55654,0
+-111.87601,34.55739,0
+-111.87414,34.55628,0
+-111.87179,34.55589,0
+-111.86605,34.55748,0
+-111.8589,34.55809,0
+-111.85688,34.55781,0
+-111.85525,34.55691,0
+-111.85416,34.55794,0
+-111.85322,34.55979,0
+-111.8535,34.56193,0
+-111.85503,34.56515,0
+-111.85571,34.56612,0
+-111.8565,34.56648,0
+-111.85867,34.5666,0
+-111.86112,34.56574,0
+-111.87832,34.56558,0
+-111.87928,34.57012,0
+-111.88527,34.58016,0
+-111.88643,34.5838,0
+-111.88622,34.5843,0
+-111.88809,34.5899,0
+-111.89051,34.59361,0
+-111.89257,34.59553,0
+-111.89505,34.59724,0
+-111.89708,34.59812,0
+-111.89742,34.59862,0
+-111.8993,34.59905,0
+-111.90256,34.60056,0
+-111.90691,34.60351,0
+-111.90994,34.60658,0
+-111.9117,34.60888,0
+-111.9117,34.60954,0
+-111.91443,34.61344,0
+-111.9179,34.61731,0
+-111.92048,34.61937,0
+-111.92232,34.62041,0
+-111.92252,34.62088,0
+-111.92753,34.62347,0
+-111.93334,34.62827,0
+-111.93344,34.62879,0
+-111.9523,34.64604,0
+-111.9571,34.65116,0
+-111.95717,34.65174,0
+-111.96449,34.66051,0
+-111.96464,34.66116,0
+-111.96682,34.66395,0
+-111.96782,34.66648,0
+-111.96816,34.66885,0
+-111.96934,34.67299,0
+-111.97207,34.67815,0
+-111.98024,34.68854,0
+-111.99065,34.70436,0
+-111.99651,34.71092,0
+-111.99952,34.71482,0
+-112.00263,34.7205,0
+-112.00244,34.72163,0
+-112.00388,34.72221,0
+-112.0051,34.72319,0
+-112.00743,34.72546,0
+-112.00859,34.72706,0
+-112.00933,34.72862,0
+-112.00977,34.73067,0
+-112.00976,34.73952,0
+-111.99592,34.73887,0
+-111.98971,34.73678,0
+-111.98467,34.73557,0
+-111.97787,34.7328,0
+-111.97312,34.73912,0
+-111.96887,34.74365,0
+-111.93114,34.77446,0
+-111.9288,34.77698,0
+-111.92391,34.78415,0
+-111.91868,34.78843,0
+-111.91769,34.78995,0
+-111.91646,34.79362,0
+-111.91193,34.80042,0
+-111.91116,34.80441,0
+-111.91046,34.80597,0
+-111.88969,34.83537,0
+-111.88863,34.83653,0
+-111.88707,34.83758,0
+-111.88468,34.83836,0
+-111.87629,34.83948,0
+-111.86901,34.83978,0
+-111.85873,34.84504,0
+-111.85732,34.8455,0
+-111.85549,34.84552,0
+-111.84998,34.84453,0
+-111.84864,34.84475,0
+-111.84551,34.84607,0
+-111.84197,34.84545,0
+-111.83999,34.84568,0
+-111.83687,34.84729,0
+-111.83029,34.8495,0
+-111.82734,34.85105,0
+-111.82448,34.85333,0
+-111.81946,34.85928,0
+-111.81745,34.86053,0
+-111.81487,34.86155,0
+-111.79476,34.86393,0
+-111.78103,34.86252,0
+-111.77888,34.86316,0
+-111.77319,34.86688,0
+-111.77161,34.86746,0
+-111.76992,34.86745,0
+-111.76491,34.86587,0
+-111.76345,34.86591,0
+-111.76231,34.86669,0
+-111.76098,34.86958,0
+-111.7596,34.87117,0
+-111.75845,34.86975,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Day 2: Oak Creek Canyon, Walnut Canyon, and the South Rim</name>
+        <description>About 139 mi: up Oak Creek Canyon on 89A, east to Walnut Canyon, then north through Flagstaff on Highways 180 and 64 to Grand Canyon Village. Routed with OSRM on OpenStreetMap data (ODbL).</description>
+        <styleUrl>#line-1267FF-5000-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+-111.75845,34.86975,0
+-111.7596,34.87117,0
+-111.75645,34.87325,0
+-111.75376,34.8766,0
+-111.75208,34.87755,0
+-111.7511,34.87854,0
+-111.74957,34.87926,0
+-111.74454,34.88482,0
+-111.74262,34.88535,0
+-111.73784,34.8852,0
+-111.73366,34.88756,0
+-111.73341,34.88871,0
+-111.73446,34.89043,0
+-111.73359,34.89277,0
+-111.73239,34.89476,0
+-111.73174,34.89911,0
+-111.73113,34.90029,0
+-111.72991,34.90139,0
+-111.72838,34.90374,0
+-111.72767,34.90581,0
+-111.72871,34.90809,0
+-111.7282,34.9116,0
+-111.72833,34.91392,0
+-111.72985,34.9155,0
+-111.73046,34.91725,0
+-111.73151,34.919,0
+-111.73345,34.92028,0
+-111.73525,34.92299,0
+-111.73531,34.92474,0
+-111.7344,34.92657,0
+-111.73446,34.92701,0
+-111.73509,34.92754,0
+-111.73854,34.92819,0
+-111.7394,34.92862,0
+-111.74097,34.9309,0
+-111.74265,34.93434,0
+-111.74718,34.93676,0
+-111.74937,34.93943,0
+-111.751,34.9409,0
+-111.7525,34.94344,0
+-111.7529,34.9466,0
+-111.7538,34.94805,0
+-111.75368,34.95149,0
+-111.75398,34.95391,0
+-111.75471,34.95574,0
+-111.75461,34.95669,0
+-111.75289,34.96046,0
+-111.75306,34.96285,0
+-111.75273,34.96431,0
+-111.7523,34.96489,0
+-111.75105,34.96553,0
+-111.74974,34.96787,0
+-111.74958,34.96869,0
+-111.75032,34.9699,0
+-111.75035,34.97066,0
+-111.74801,34.97274,0
+-111.74647,34.97648,0
+-111.746,34.97907,0
+-111.74729,34.98085,0
+-111.74743,34.98149,0
+-111.7456,34.98694,0
+-111.74443,34.98858,0
+-111.74288,34.99001,0
+-111.74171,34.99011,0
+-111.74037,34.98903,0
+-111.73919,34.98885,0
+-111.73754,34.98983,0
+-111.73573,34.99152,0
+-111.73581,34.99249,0
+-111.73719,34.9943,0
+-111.73861,34.99843,0
+-111.73841,34.99914,0
+-111.73676,35.00105,0
+-111.73601,35.00242,0
+-111.7345,35.00345,0
+-111.73406,35.00452,0
+-111.73437,35.00553,0
+-111.73743,35.00894,0
+-111.73802,35.01095,0
+-111.73713,35.01879,0
+-111.7363,35.02159,0
+-111.73578,35.02497,0
+-111.73619,35.02528,0
+-111.73877,35.02511,0
+-111.73994,35.02547,0
+-111.74128,35.02517,0
+-111.74109,35.02562,0
+-111.73795,35.02578,0
+-111.73745,35.02745,0
+-111.73797,35.02754,0
+-111.7381,35.02659,0
+-111.73855,35.02611,0
+-111.74,35.02614,0
+-111.74137,35.02661,0
+-111.74214,35.02826,0
+-111.74291,35.0287,0
+-111.74256,35.02892,0
+-111.74193,35.02858,0
+-111.74091,35.02693,0
+-111.73966,35.0267,0
+-111.73925,35.02764,0
+-111.74144,35.02898,0
+-111.74114,35.03007,0
+-111.74072,35.03018,0
+-111.73995,35.02943,0
+-111.735,35.02962,0
+-111.73404,35.03044,0
+-111.73412,35.03198,0
+-111.73342,35.03186,0
+-111.73353,35.02992,0
+-111.73378,35.02958,0
+-111.73342,35.02963,0
+-111.73342,35.03186,0
+-111.73412,35.03198,0
+-111.7344,35.03422,0
+-111.73335,35.03742,0
+-111.73384,35.04107,0
+-111.73239,35.058,0
+-111.73312,35.06471,0
+-111.73031,35.07564,0
+-111.72952,35.08242,0
+-111.72986,35.08509,0
+-111.73301,35.09617,0
+-111.73297,35.09775,0
+-111.73227,35.09913,0
+-111.72281,35.1081,0
+-111.72094,35.109,0
+-111.71771,35.10966,0
+-111.7158,35.1108,0
+-111.7081,35.12,0
+-111.70584,35.1211,0
+-111.69669,35.12317,0
+-111.69468,35.12425,0
+-111.69283,35.12589,0
+-111.68979,35.13043,0
+-111.68642,35.13434,0
+-111.6861,35.13627,0
+-111.68689,35.13852,0
+-111.6869,35.13978,0
+-111.68317,35.1396,0
+-111.68382,35.14245,0
+-111.68373,35.14371,0
+-111.68049,35.15276,0
+-111.67865,35.15664,0
+-111.67493,35.16181,0
+-111.67051,35.16594,0
+-111.66791,35.16762,0
+-111.66195,35.17032,0
+-111.65962,35.17079,0
+-111.65212,35.17139,0
+-111.6488,35.17236,0
+-111.64538,35.174,0
+-111.64247,35.17609,0
+-111.63068,35.18603,0
+-111.62056,35.19219,0
+-111.5983,35.20901,0
+-111.59287,35.21227,0
+-111.58736,35.21472,0
+-111.58076,35.21674,0
+-111.57488,35.21781,0
+-111.56955,35.21823,0
+-111.56233,35.21804,0
+-111.55804,35.21751,0
+-111.54238,35.21424,0
+-111.52395,35.20997,0
+-111.51723,35.20795,0
+-111.51666,35.20593,0
+-111.51462,35.20246,0
+-111.5126,35.2011,0
+-111.50889,35.19981,0
+-111.50682,35.19806,0
+-111.50607,35.19663,0
+-111.50464,35.19214,0
+-111.50116,35.18655,0
+-111.50105,35.18397,0
+-111.50367,35.17638,0
+-111.50556,35.17458,0
+-111.50898,35.17347,0
+-111.50955,35.17267,0
+-111.50922,35.17196,0
+-111.5094,35.17296,0
+-111.50912,35.17333,0
+-111.50556,35.17458,0
+-111.50367,35.17638,0
+-111.50105,35.18397,0
+-111.50105,35.18615,0
+-111.50154,35.18742,0
+-111.50464,35.19214,0
+-111.5066,35.19775,0
+-111.50844,35.19955,0
+-111.5126,35.2011,0
+-111.51462,35.20246,0
+-111.51666,35.20593,0
+-111.51759,35.20949,0
+-111.52268,35.21069,0
+-111.52438,35.21144,0
+-111.52551,35.21101,0
+-111.5276,35.21139,0
+-111.55055,35.21654,0
+-111.56104,35.21847,0
+-111.56817,35.21882,0
+-111.57555,35.21827,0
+-111.584,35.21647,0
+-111.59038,35.21414,0
+-111.59771,35.21012,0
+-111.618,35.19487,0
+-111.62307,35.19205,0
+-111.62783,35.19226,0
+-111.62829,35.19312,0
+-111.62799,35.19431,0
+-111.62832,35.19515,0
+-111.63396,35.19372,0
+-111.63795,35.19403,0
+-111.65142,35.19824,0
+-111.65094,35.19917,0
+-111.64983,35.19882,0
+-111.65029,35.19788,0
+-111.65276,35.1987,0
+-111.65357,35.19861,0
+-111.65533,35.19526,0
+-111.65841,35.19287,0
+-111.66061,35.19287,0
+-111.66193,35.19247,0
+-111.66755,35.18844,0
+-111.67013,35.18803,0
+-111.68392,35.18783,0
+-111.68907,35.18882,0
+-111.69512,35.1893,0
+-111.71089,35.19301,0
+-111.73138,35.19284,0
+-111.73672,35.19445,0
+-111.74085,35.19706,0
+-111.74397,35.19834,0
+-111.74627,35.1989,0
+-111.75346,35.19977,0
+-111.76471,35.20328,0
+-111.76753,35.2046,0
+-111.76927,35.20599,0
+-111.77279,35.2109,0
+-111.77495,35.21256,0
+-111.78562,35.21667,0
+-111.79205,35.22134,0
+-111.79725,35.2245,0
+-111.8401,35.2448,0
+-111.84601,35.24704,0
+-111.85381,35.2489,0
+-111.85969,35.24955,0
+-111.86527,35.24962,0
+-111.87122,35.2491,0
+-111.88205,35.24725,0
+-111.88697,35.24743,0
+-111.89097,35.24834,0
+-111.89714,35.25113,0
+-111.901,35.25235,0
+-111.90977,35.25328,0
+-111.92469,35.25686,0
+-111.92943,35.25731,0
+-111.9352,35.25661,0
+-111.96961,35.24851,0
+-111.97548,35.24788,0
+-111.9815,35.24802,0
+-111.98855,35.24919,0
+-112.00126,35.25331,0
+-112.04582,35.26398,0
+-112.05335,35.26509,0
+-112.05859,35.26499,0
+-112.06406,35.26415,0
+-112.06889,35.2627,0
+-112.07757,35.25908,0
+-112.08059,35.25836,0
+-112.08352,35.25807,0
+-112.09722,35.25862,0
+-112.1406,35.25816,0
+-112.14466,35.25857,0
+-112.15088,35.26111,0
+-112.15025,35.26261,0
+-112.15006,35.26638,0
+-112.14564,35.2837,0
+-112.14167,35.29282,0
+-112.14147,35.29707,0
+-112.14224,35.30013,0
+-112.14886,35.31605,0
+-112.15231,35.32117,0
+-112.15917,35.33467,0
+-112.16555,35.34324,0
+-112.16647,35.34535,0
+-112.16719,35.3603,0
+-112.16659,35.36278,0
+-112.16185,35.37639,0
+-112.16156,35.37879,0
+-112.16196,35.38075,0
+-112.16859,35.39647,0
+-112.16918,35.39856,0
+-112.17168,35.44371,0
+-112.17036,35.45669,0
+-112.17311,35.4663,0
+-112.17716,35.47499,0
+-112.17753,35.47724,0
+-112.17467,35.48872,0
+-112.17347,35.50695,0
+-112.17298,35.50955,0
+-112.16291,35.54105,0
+-112.1463,35.60418,0
+-112.14466,35.61395,0
+-112.13926,35.65357,0
+-112.14029,35.65382,0
+-112.14023,35.65469,0
+-112.1391,35.65474,0
+-112.13133,35.71232,0
+-112.13087,35.76183,0
+-112.12923,35.77785,0
+-112.132,35.81819,0
+-112.13195,35.83871,0
+-112.1336,35.85205,0
+-112.13372,35.85517,0
+-112.13212,35.88098,0
+-112.13026,35.894,0
+-112.12953,35.90461,0
+-112.13193,35.95815,0
+-112.13163,35.96117,0
+-112.1307,35.96438,0
+-112.12913,35.96766,0
+-112.12875,35.9679,0
+-112.12516,35.97635,0
+-112.12479,35.97667,0
+-112.1237,35.98087,0
+-112.12331,35.98352,0
+-112.12336,35.99063,0
+-112.12302,35.99358,0
+-112.12246,35.99558,0
+-112.12122,35.9963,0
+-112.12092,35.99683,0
+-112.12093,36.00025,0
+-112.12141,36.00124,0
+-112.12131,36.00383,0
+-112.12027,36.01221,0
+-112.12071,36.01608,0
+-112.12259,36.0215,0
+-112.12298,36.02628,0
+-112.12304,36.03221,0
+-112.12164,36.03952,0
+-112.12409,36.03967,0
+-112.1269,36.04115,0
+-112.12797,36.0442,0
+-112.13026,36.04669,0
+-112.13028,36.04975,0
+-112.13284,36.05167,0
+-112.13572,36.0525,0
+-112.13698,36.05328,0
+-112.1384,36.05552,0
+-112.13574,36.05616,0
+-112.13545,36.05679,0
+-112.13673,36.05695,0
+-112.13853,36.05635,0
+-112.13878,36.05653,0
+-112.13859,36.05682,0
+-112.13755,36.05718,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Day 4: Desert View Drive to Page</name>
+        <description>About 142 mi: east along the rim on Desert View Drive, out through Cameron, and north on US 89 to Horseshoe Bend and Page. Routed with OSRM on OpenStreetMap data (ODbL).</description>
+        <styleUrl>#line-1267FF-5000-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+-112.13755,36.05718,0
+-112.13883,36.0565,0
+-112.14016,36.05637,0
+-112.14415,36.05697,0
+-112.14444,36.05653,0
+-112.14049,36.0559,0
+-112.13918,36.05538,0
+-112.1384,36.05552,0
+-112.13722,36.05353,0
+-112.13645,36.05287,0
+-112.13334,36.05192,0
+-112.13051,36.05006,0
+-112.1301,36.04924,0
+-112.13026,36.04669,0
+-112.12797,36.0442,0
+-112.12713,36.04141,0
+-112.12373,36.03958,0
+-112.12164,36.03952,0
+-112.12101,36.04167,0
+-112.1199,36.04356,0
+-112.11878,36.04486,0
+-112.117,36.04617,0
+-112.10875,36.04982,0
+-112.1054,36.05215,0
+-112.10206,36.05071,0
+-112.09879,36.04998,0
+-112.09404,36.04789,0
+-112.09108,36.04725,0
+-112.08739,36.04705,0
+-112.08519,36.04627,0
+-112.07297,36.03701,0
+-112.06877,36.03454,0
+-112.0674,36.0331,0
+-112.06505,36.02625,0
+-112.06633,36.0157,0
+-112.0657,36.0132,0
+-112.06467,36.01199,0
+-112.0632,36.0114,0
+-112.06001,36.01109,0
+-112.0515,36.00849,0
+-112.03159,35.99612,0
+-112.02539,35.99386,0
+-112.02355,35.99358,0
+-112.02164,35.99379,0
+-112.01474,35.99674,0
+-112.01093,35.99731,0
+-112.0071,35.99681,0
+-112.00168,35.99413,0
+-111.9981,35.99316,0
+-111.99506,35.99132,0
+-111.99187,35.98852,0
+-111.99024,35.98524,0
+-111.98834,35.97864,0
+-111.98727,35.9774,0
+-111.98292,35.97559,0
+-111.98131,35.97263,0
+-111.97893,35.97041,0
+-111.97534,35.96877,0
+-111.97224,35.96821,0
+-111.97011,35.96843,0
+-111.96573,35.97018,0
+-111.96467,35.97113,0
+-111.96359,35.97311,0
+-111.96213,35.97462,0
+-111.95797,35.97651,0
+-111.95558,35.97884,0
+-111.95198,35.98107,0
+-111.94995,35.98128,0
+-111.94661,35.98015,0
+-111.94518,35.98026,0
+-111.94405,35.98075,0
+-111.94058,35.98339,0
+-111.93878,35.98725,0
+-111.92593,36.0013,0
+-111.92428,36.0022,0
+-111.91732,36.00393,0
+-111.91396,36.00634,0
+-111.91254,36.00891,0
+-111.90899,36.01104,0
+-111.90568,36.01151,0
+-111.90453,36.01136,0
+-111.89699,36.00754,0
+-111.89555,36.00718,0
+-111.89426,36.00758,0
+-111.89247,36.0094,0
+-111.89146,36.00934,0
+-111.88992,36.00813,0
+-111.8886,36.00808,0
+-111.88493,36.0095,0
+-111.8829,36.0109,0
+-111.88085,36.01111,0
+-111.87804,36.01208,0
+-111.87679,36.01192,0
+-111.87541,36.01044,0
+-111.87473,36.01028,0
+-111.87425,36.01064,0
+-111.87299,36.01299,0
+-111.86352,36.01664,0
+-111.86148,36.01965,0
+-111.85843,36.02203,0
+-111.85617,36.02315,0
+-111.85248,36.02704,0
+-111.85278,36.02763,0
+-111.85229,36.02897,0
+-111.85268,36.02984,0
+-111.85238,36.03202,0
+-111.85269,36.03282,0
+-111.8531,36.03287,0
+-111.85318,36.03238,0
+-111.85289,36.03236,0
+-111.85276,36.03282,0
+-111.85238,36.03202,0
+-111.85268,36.02984,0
+-111.85229,36.02897,0
+-111.85278,36.02763,0
+-111.85248,36.02704,0
+-111.84873,36.02884,0
+-111.83996,36.03581,0
+-111.83859,36.03741,0
+-111.83725,36.03764,0
+-111.83571,36.03645,0
+-111.83468,36.03639,0
+-111.83342,36.03806,0
+-111.83236,36.03881,0
+-111.8306,36.03931,0
+-111.82958,36.03912,0
+-111.82907,36.03976,0
+-111.82821,36.03938,0
+-111.82772,36.03948,0
+-111.82561,36.04176,0
+-111.82572,36.04203,0
+-111.82606,36.04194,0
+-111.82625,36.04127,0
+-111.8276,36.03957,0
+-111.82821,36.03938,0
+-111.82907,36.03976,0
+-111.82958,36.03912,0
+-111.82906,36.03856,0
+-111.82906,36.0379,0
+-111.83059,36.03598,0
+-111.8316,36.03393,0
+-111.83159,36.03239,0
+-111.82857,36.02951,0
+-111.82619,36.02538,0
+-111.82402,36.02339,0
+-111.82126,36.02215,0
+-111.81599,36.02115,0
+-111.81297,36.01951,0
+-111.80927,36.01863,0
+-111.80789,36.01787,0
+-111.80717,36.0163,0
+-111.8076,36.01401,0
+-111.80843,36.01183,0
+-111.80799,36.01056,0
+-111.80478,36.00844,0
+-111.80226,36.00513,0
+-111.79867,36.00318,0
+-111.79698,36.00155,0
+-111.79634,36.00004,0
+-111.7963,35.99841,0
+-111.79936,35.99176,0
+-111.79945,35.98996,0
+-111.79887,35.98776,0
+-111.79134,35.97781,0
+-111.78998,35.97552,0
+-111.78109,35.95113,0
+-111.77961,35.94784,0
+-111.76364,35.92665,0
+-111.76208,35.92505,0
+-111.76021,35.9239,0
+-111.75785,35.92311,0
+-111.7555,35.92284,0
+-111.73219,35.92357,0
+-111.73041,35.92443,0
+-111.72638,35.92782,0
+-111.72419,35.92896,0
+-111.71114,35.93161,0
+-111.70947,35.93225,0
+-111.70349,35.93862,0
+-111.701,35.93964,0
+-111.69906,35.93951,0
+-111.69449,35.93709,0
+-111.69142,35.93656,0
+-111.683,35.9368,0
+-111.6767,35.93812,0
+-111.66356,35.93928,0
+-111.65956,35.93769,0
+-111.65609,35.93728,0
+-111.64888,35.93546,0
+-111.64402,35.93494,0
+-111.63878,35.93286,0
+-111.62374,35.93116,0
+-111.61914,35.92942,0
+-111.61123,35.9248,0
+-111.60874,35.92385,0
+-111.60592,35.92353,0
+-111.58714,35.92374,0
+-111.5794,35.92228,0
+-111.56963,35.91916,0
+-111.56627,35.91728,0
+-111.55083,35.90716,0
+-111.5195,35.87797,0
+-111.51753,35.87642,0
+-111.51489,35.87531,0
+-111.50207,35.87275,0
+-111.49352,35.86958,0
+-111.4899,35.86757,0
+-111.48095,35.8602,0
+-111.47842,35.85895,0
+-111.47478,35.85836,0
+-111.45146,35.85913,0
+-111.4474,35.85845,0
+-111.43965,35.85596,0
+-111.437,35.85569,0
+-111.42934,35.85577,0
+-111.42603,35.85539,0
+-111.42494,35.85466,0
+-111.41799,35.86234,0
+-111.41518,35.86658,0
+-111.41327,35.87071,0
+-111.41209,35.87455,0
+-111.41288,35.87468,0
+-111.4127,35.87594,0
+-111.41362,35.87628,0
+-111.41441,35.87594,0
+-111.41344,35.87572,0
+-111.41346,35.8747,0
+-111.41209,35.87455,0
+-111.40721,35.89126,0
+-111.40611,35.89601,0
+-111.39829,35.95227,0
+-111.3929,35.99358,0
+-111.39323,35.99978,0
+-111.39799,36.0286,0
+-111.3982,36.03168,0
+-111.39766,36.03825,0
+-111.39156,36.07925,0
+-111.39218,36.08494,0
+-111.39607,36.10011,0
+-111.39621,36.10381,0
+-111.39483,36.11933,0
+-111.39482,36.1239,0
+-111.39964,36.17477,0
+-111.39911,36.17807,0
+-111.39465,36.18686,0
+-111.3936,36.18979,0
+-111.39316,36.19232,0
+-111.39378,36.20704,0
+-111.39566,36.21564,0
+-111.39714,36.21932,0
+-111.40052,36.22562,0
+-111.4162,36.24539,0
+-111.42037,36.25367,0
+-111.42178,36.25585,0
+-111.4428,36.28181,0
+-111.45386,36.29652,0
+-111.46046,36.3038,0
+-111.4647,36.30772,0
+-111.47001,36.31257,0
+-111.4766,36.31748,0
+-111.49273,36.33415,0
+-111.49867,36.34202,0
+-111.50378,36.34698,0
+-111.50513,36.34976,0
+-111.50667,36.35617,0
+-111.50809,36.35998,0
+-111.51355,36.36932,0
+-111.52569,36.39409,0
+-111.52676,36.39557,0
+-111.53258,36.40147,0
+-111.5363,36.40683,0
+-111.54821,36.42994,0
+-111.56605,36.46133,0
+-111.56837,36.46645,0
+-111.58449,36.50755,0
+-111.58622,36.50993,0
+-111.5915,36.51541,0
+-111.59695,36.51959,0
+-111.60388,36.52777,0
+-111.61405,36.53821,0
+-111.6197,36.54355,0
+-111.63466,36.56007,0
+-111.64076,36.56986,0
+-111.6432,36.57563,0
+-111.65621,36.59378,0
+-111.65708,36.59685,0
+-111.65575,36.60433,0
+-111.65305,36.63125,0
+-111.65248,36.63289,0
+-111.65076,36.63444,0
+-111.64867,36.63511,0
+-111.6367,36.63444,0
+-111.6347,36.6346,0
+-111.63233,36.63559,0
+-111.62987,36.6384,0
+-111.62972,36.63938,0
+-111.63,36.64037,0
+-111.6328,36.64312,0
+-111.63287,36.6457,0
+-111.63339,36.64733,0
+-111.63333,36.64813,0
+-111.63214,36.65106,0
+-111.63276,36.65518,0
+-111.63202,36.65782,0
+-111.63286,36.66011,0
+-111.63319,36.66458,0
+-111.63278,36.66586,0
+-111.63103,36.66759,0
+-111.62764,36.66907,0
+-111.62572,36.66915,0
+-111.6237,36.66839,0
+-111.62214,36.6683,0
+-111.62085,36.66869,0
+-111.61964,36.66972,0
+-111.60311,36.69385,0
+-111.57369,36.75254,0
+-111.55842,36.771,0
+-111.55338,36.77755,0
+-111.54585,36.78486,0
+-111.54448,36.78558,0
+-111.54259,36.78612,0
+-111.54099,36.78611,0
+-111.53803,36.7845,0
+-111.53643,36.78422,0
+-111.53363,36.78498,0
+-111.53056,36.78523,0
+-111.52881,36.78634,0
+-111.50899,36.83197,0
+-111.50854,36.83458,0
+-111.50787,36.8507,0
+-111.50174,36.87406,0
+-111.50078,36.87661,0
+-111.48468,36.90421,0
+-111.48391,36.9049,0
+-111.48355,36.9061,0
+-111.48091,36.91061,0
+-111.47282,36.92145,0
+-111.47218,36.92315,0
+-111.47195,36.92544,0
+-111.46888,36.92575,0
+-111.46476,36.92529,0
+-111.46411,36.92437,0
+-111.46394,36.92066,0
+-111.46345,36.92025,0
+-111.46206,36.9199,0
+-111.46157,36.92104,0
+-111.45822,36.92546,0
+-111.4591,36.92614,0
+-111.45983,36.92546,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Day 5: Antelope Canyon, Sunset Crater, and back to Sedona</name>
+        <description>About 192 mi: Upper Antelope Canyon, south on US 89 to Sunset Crater, then Flagstaff and down Oak Creek Canyon to Sedona. Routed with OSRM on OpenStreetMap data (ODbL).</description>
+        <styleUrl>#line-1267FF-5000-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+-111.45983,36.92546,0
+-111.4591,36.92614,0
+-111.45822,36.92546,0
+-111.46157,36.92104,0
+-111.46206,36.9199,0
+-111.46345,36.92025,0
+-111.46394,36.92066,0
+-111.46415,36.92458,0
+-111.46515,36.92545,0
+-111.46959,36.92576,0
+-111.47348,36.92546,0
+-111.47385,36.92515,0
+-111.47404,36.92392,0
+-111.47471,36.92324,0
+-111.47505,36.92151,0
+-111.47605,36.92241,0
+-111.47696,36.9239,0
+-111.4773,36.92389,0
+-111.47505,36.92151,0
+-111.47566,36.92115,0
+-111.47652,36.91972,0
+-111.47631,36.91914,0
+-111.47498,36.91849,0
+-111.48091,36.91061,0
+-111.48355,36.9061,0
+-111.48448,36.90509,0
+-111.48436,36.90481,0
+-111.48329,36.90466,0
+-111.47679,36.90221,0
+-111.45821,36.90218,0
+-111.45466,36.90103,0
+-111.45363,36.90115,0
+-111.45267,36.89969,0
+-111.45145,36.89863,0
+-111.44783,36.89784,0
+-111.44659,36.89722,0
+-111.44504,36.89502,0
+-111.4399,36.89557,0
+-111.42295,36.89984,0
+-111.42094,36.89999,0
+-111.3742,36.89194,0
+-111.37065,36.89097,0
+-111.35038,36.88144,0
+-111.35054,36.88102,0
+-111.34986,36.88062,0
+-111.34846,36.87741,0
+-111.34727,36.86912,0
+-111.34737,36.85225,0
+-111.34727,36.86912,0
+-111.34846,36.87741,0
+-111.34986,36.88062,0
+-111.35054,36.88102,0
+-111.35038,36.88144,0
+-111.37198,36.89145,0
+-111.42094,36.89999,0
+-111.42295,36.89984,0
+-111.44088,36.89541,0
+-111.44766,36.89488,0
+-111.45486,36.89601,0
+-111.45834,36.89586,0
+-111.4702,36.89148,0
+-111.47231,36.89107,0
+-111.47464,36.89129,0
+-111.48987,36.89523,0
+-111.50123,36.87563,0
+-111.50798,36.85007,0
+-111.50854,36.83458,0
+-111.50899,36.83197,0
+-111.5286,36.78667,0
+-111.52938,36.78578,0
+-111.53056,36.78523,0
+-111.53363,36.78498,0
+-111.53643,36.78422,0
+-111.53803,36.7845,0
+-111.54099,36.78611,0
+-111.54259,36.78612,0
+-111.54448,36.78558,0
+-111.54585,36.78486,0
+-111.55338,36.77755,0
+-111.55842,36.771,0
+-111.57369,36.75254,0
+-111.60311,36.69385,0
+-111.61964,36.66972,0
+-111.62085,36.66869,0
+-111.62214,36.6683,0
+-111.6237,36.66839,0
+-111.62572,36.66915,0
+-111.62764,36.66907,0
+-111.63103,36.66759,0
+-111.63234,36.66654,0
+-111.63319,36.66458,0
+-111.63286,36.66011,0
+-111.63202,36.65782,0
+-111.63276,36.65518,0
+-111.63214,36.65106,0
+-111.63333,36.64813,0
+-111.63339,36.64733,0
+-111.63287,36.6457,0
+-111.6328,36.64312,0
+-111.63,36.64037,0
+-111.62972,36.63938,0
+-111.62987,36.6384,0
+-111.63233,36.63559,0
+-111.6347,36.6346,0
+-111.6367,36.63444,0
+-111.64867,36.63511,0
+-111.65076,36.63444,0
+-111.65248,36.63289,0
+-111.65305,36.63125,0
+-111.65575,36.60433,0
+-111.65708,36.59685,0
+-111.65621,36.59378,0
+-111.6432,36.57563,0
+-111.64076,36.56986,0
+-111.63466,36.56007,0
+-111.6197,36.54355,0
+-111.61405,36.53821,0
+-111.60388,36.52777,0
+-111.59695,36.51959,0
+-111.5915,36.51541,0
+-111.58622,36.50993,0
+-111.58449,36.50755,0
+-111.56837,36.46645,0
+-111.56605,36.46133,0
+-111.54821,36.42994,0
+-111.5363,36.40683,0
+-111.53258,36.40147,0
+-111.52676,36.39557,0
+-111.52569,36.39409,0
+-111.51355,36.36932,0
+-111.50809,36.35998,0
+-111.50667,36.35617,0
+-111.50513,36.34976,0
+-111.50378,36.34698,0
+-111.49867,36.34202,0
+-111.49273,36.33415,0
+-111.4766,36.31748,0
+-111.47001,36.31257,0
+-111.4647,36.30772,0
+-111.46046,36.3038,0
+-111.45386,36.29652,0
+-111.4428,36.28181,0
+-111.42178,36.25585,0
+-111.42037,36.25367,0
+-111.4162,36.24539,0
+-111.40052,36.22562,0
+-111.39714,36.21932,0
+-111.39566,36.21564,0
+-111.39378,36.20704,0
+-111.39316,36.19232,0
+-111.3936,36.18979,0
+-111.39465,36.18686,0
+-111.39911,36.17807,0
+-111.39964,36.17477,0
+-111.39482,36.1239,0
+-111.39483,36.11933,0
+-111.39621,36.10381,0
+-111.39607,36.10011,0
+-111.39218,36.08494,0
+-111.39156,36.07925,0
+-111.39766,36.03825,0
+-111.3982,36.03168,0
+-111.39799,36.0286,0
+-111.39323,35.99978,0
+-111.3929,35.99358,0
+-111.40584,35.8975,0
+-111.40753,35.89009,0
+-111.41264,35.8732,0
+-111.4137,35.87011,0
+-111.41537,35.86668,0
+-111.41879,35.8616,0
+-111.42466,35.85528,0
+-111.42518,35.85504,0
+-111.43236,35.84655,0
+-111.4351,35.84193,0
+-111.43652,35.83749,0
+-111.44264,35.81359,0
+-111.44828,35.79487,0
+-111.44991,35.79048,0
+-111.45265,35.78588,0
+-111.45963,35.77774,0
+-111.46218,35.77365,0
+-111.46383,35.76978,0
+-111.46754,35.75887,0
+-111.48451,35.72184,0
+-111.48623,35.71894,0
+-111.49699,35.7034,0
+-111.50359,35.69235,0
+-111.50477,35.68961,0
+-111.51647,35.64894,0
+-111.53083,35.57485,0
+-111.54341,35.52318,0
+-111.54448,35.51601,0
+-111.55475,35.49276,0
+-111.55902,35.46705,0
+-111.58089,35.3826,0
+-111.58048,35.38014,0
+-111.57608,35.37221,0
+-111.57369,35.37263,0
+-111.56882,35.37217,0
+-111.56481,35.37108,0
+-111.56247,35.37083,0
+-111.55904,35.37214,0
+-111.55507,35.37228,0
+-111.55229,35.37327,0
+-111.54951,35.37311,0
+-111.54773,35.37259,0
+-111.54587,35.37071,0
+-111.54264,35.36907,0
+-111.54292,35.36862,0
+-111.54352,35.36886,0
+-111.54292,35.36862,0
+-111.54264,35.36907,0
+-111.54587,35.37071,0
+-111.54773,35.37259,0
+-111.54951,35.37311,0
+-111.55229,35.37327,0
+-111.55507,35.37228,0
+-111.55904,35.37214,0
+-111.56247,35.37083,0
+-111.56481,35.37108,0
+-111.56882,35.37217,0
+-111.57369,35.37263,0
+-111.57608,35.37221,0
+-111.57234,35.36541,0
+-111.56885,35.35191,0
+-111.5676,35.35058,0
+-111.56461,35.34896,0
+-111.56356,35.34806,0
+-111.56082,35.34365,0
+-111.5589,35.3416,0
+-111.54858,35.33341,0
+-111.54298,35.32393,0
+-111.54266,35.31317,0
+-111.54282,35.3022,0
+-111.54223,35.28408,0
+-111.54379,35.27329,0
+-111.54868,35.26269,0
+-111.55006,35.2607,0
+-111.55997,35.24978,0
+-111.57266,35.23808,0
+-111.5816,35.22572,0
+-111.58372,35.22404,0
+-111.58907,35.22068,0
+-111.59556,35.2157,0
+-111.61283,35.20634,0
+-111.62095,35.19779,0
+-111.62437,35.19623,0
+-111.63278,35.19394,0
+-111.63523,35.19365,0
+-111.63858,35.1942,0
+-111.65142,35.19824,0
+-111.65094,35.19917,0
+-111.64983,35.19882,0
+-111.65029,35.19788,0
+-111.6529,35.19873,0
+-111.65374,35.19847,0
+-111.65533,35.19526,0
+-111.6602,35.19149,0
+-111.66138,35.1898,0
+-111.66159,35.18861,0
+-111.6613,35.17905,0
+-111.66187,35.17339,0
+-111.66243,35.17173,0
+-111.66432,35.16972,0
+-111.66922,35.16716,0
+-111.67235,35.16478,0
+-111.67543,35.16164,0
+-111.67802,35.15818,0
+-111.68042,35.15366,0
+-111.68567,35.14013,0
+-111.68721,35.13996,0
+-111.6861,35.13627,0
+-111.68642,35.13434,0
+-111.68979,35.13043,0
+-111.69275,35.12599,0
+-111.69468,35.12425,0
+-111.69669,35.12317,0
+-111.70584,35.1211,0
+-111.7081,35.12,0
+-111.7158,35.1108,0
+-111.71771,35.10966,0
+-111.72094,35.109,0
+-111.72281,35.1081,0
+-111.73268,35.09854,0
+-111.73307,35.09733,0
+-111.73301,35.09617,0
+-111.72986,35.08509,0
+-111.72952,35.08242,0
+-111.73031,35.07564,0
+-111.73312,35.06471,0
+-111.73239,35.058,0
+-111.73384,35.04107,0
+-111.73335,35.03742,0
+-111.7344,35.03422,0
+-111.73412,35.03198,0
+-111.73342,35.03186,0
+-111.73353,35.02992,0
+-111.73378,35.02958,0
+-111.73342,35.02963,0
+-111.73342,35.03186,0
+-111.73412,35.03198,0
+-111.73404,35.03044,0
+-111.735,35.02962,0
+-111.73995,35.02943,0
+-111.74072,35.03018,0
+-111.74114,35.03007,0
+-111.74144,35.02898,0
+-111.73925,35.02764,0
+-111.73966,35.0267,0
+-111.74091,35.02693,0
+-111.74193,35.02858,0
+-111.74256,35.02892,0
+-111.74291,35.0287,0
+-111.74214,35.02826,0
+-111.74137,35.02661,0
+-111.74,35.02614,0
+-111.73855,35.02611,0
+-111.7381,35.02659,0
+-111.73797,35.02754,0
+-111.73745,35.02745,0
+-111.73795,35.02578,0
+-111.74109,35.02562,0
+-111.74128,35.02517,0
+-111.73994,35.02547,0
+-111.73877,35.02511,0
+-111.73619,35.02528,0
+-111.73578,35.02497,0
+-111.7363,35.02159,0
+-111.73713,35.01879,0
+-111.73802,35.01095,0
+-111.73743,35.00894,0
+-111.73437,35.00553,0
+-111.73406,35.00452,0
+-111.7345,35.00345,0
+-111.73601,35.00242,0
+-111.73676,35.00105,0
+-111.73841,34.99914,0
+-111.73861,34.99843,0
+-111.73719,34.9943,0
+-111.73581,34.99249,0
+-111.73573,34.99152,0
+-111.73754,34.98983,0
+-111.73919,34.98885,0
+-111.74037,34.98903,0
+-111.74171,34.99011,0
+-111.74288,34.99001,0
+-111.74443,34.98858,0
+-111.7456,34.98694,0
+-111.74743,34.98149,0
+-111.74729,34.98085,0
+-111.746,34.97907,0
+-111.74647,34.97648,0
+-111.74801,34.97274,0
+-111.75035,34.97066,0
+-111.75032,34.9699,0
+-111.74958,34.96869,0
+-111.74974,34.96787,0
+-111.75105,34.96553,0
+-111.7523,34.96489,0
+-111.75273,34.96431,0
+-111.75306,34.96285,0
+-111.75289,34.96046,0
+-111.75461,34.95669,0
+-111.75471,34.95574,0
+-111.75398,34.95391,0
+-111.75368,34.95149,0
+-111.7538,34.94805,0
+-111.7529,34.9466,0
+-111.7525,34.94344,0
+-111.751,34.9409,0
+-111.74937,34.93943,0
+-111.74718,34.93676,0
+-111.74265,34.93434,0
+-111.74097,34.9309,0
+-111.7394,34.92862,0
+-111.73854,34.92819,0
+-111.73509,34.92754,0
+-111.73446,34.92701,0
+-111.7344,34.92657,0
+-111.73531,34.92474,0
+-111.73525,34.92299,0
+-111.73345,34.92028,0
+-111.73151,34.919,0
+-111.73046,34.91725,0
+-111.72985,34.9155,0
+-111.72822,34.91365,0
+-111.7282,34.9116,0
+-111.72872,34.90828,0
+-111.72847,34.90731,0
+-111.72778,34.90637,0
+-111.72772,34.90546,0
+-111.7287,34.90322,0
+-111.73166,34.89936,0
+-111.73239,34.89476,0
+-111.73359,34.89277,0
+-111.73446,34.89043,0
+-111.73341,34.88871,0
+-111.73366,34.88756,0
+-111.73784,34.8852,0
+-111.74262,34.88535,0
+-111.74454,34.88482,0
+-111.74957,34.87926,0
+-111.7511,34.87854,0
+-111.75208,34.87755,0
+-111.75376,34.8766,0
+-111.75586,34.87385,0
+-111.76018,34.87074,0
+-111.76104,34.86983,0
+-111.76209,34.86718,0
+-111.76286,34.86639,0
+-111.76445,34.866,0
+-111.76992,34.86745,0
+-111.77161,34.86746,0
+-111.77319,34.86688,0
+-111.77888,34.86316,0
+-111.78103,34.86252,0
+-111.79336,34.86391,0
+-111.79813,34.86359,0
+-111.79832,34.86403,0
+-111.79905,34.86391,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Day 6: Montezuma Castle and back to Phoenix</name>
+        <description>About 134 mi: through Cottonwood to Montezuma Castle, then south on I-17 to the airport. Routed with OSRM on OpenStreetMap data (ODbL).</description>
+        <styleUrl>#line-1267FF-5000-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+-111.79905,34.86391,0
+-111.79992,34.86397,0
+-111.79991,34.86339,0
+-111.81393,34.86177,0
+-111.81659,34.86092,0
+-111.82036,34.85861,0
+-111.82459,34.8534,0
+-111.82789,34.85088,0
+-111.83096,34.84936,0
+-111.8371,34.84739,0
+-111.84029,34.8458,0
+-111.84192,34.84564,0
+-111.84545,34.84628,0
+-111.84987,34.84472,0
+-111.85555,34.84572,0
+-111.85747,34.84567,0
+-111.86895,34.84,0
+-111.87572,34.83973,0
+-111.8833,34.83875,0
+-111.88569,34.83833,0
+-111.8877,34.83747,0
+-111.88985,34.83552,0
+-111.91178,34.80447,0
+-111.91294,34.80237,0
+-111.91437,34.7985,0
+-111.9167,34.79507,0
+-111.91766,34.79192,0
+-111.91852,34.7903,0
+-111.92503,34.78359,0
+-111.92984,34.77624,0
+-111.93197,34.77419,0
+-111.96801,34.74488,0
+-111.97299,34.73979,0
+-111.97807,34.73287,0
+-111.98467,34.73557,0
+-111.98971,34.73678,0
+-111.99592,34.73887,0
+-112.00976,34.73952,0
+-112.00977,34.73067,0
+-112.00933,34.72862,0
+-112.00859,34.72706,0
+-112.00743,34.72546,0
+-112.0051,34.72319,0
+-112.00388,34.72221,0
+-112.00244,34.72163,0
+-112.00263,34.7205,0
+-111.99952,34.71482,0
+-111.99651,34.71092,0
+-111.99065,34.70436,0
+-111.9733,34.67803,0
+-111.97208,34.67564,0
+-111.96908,34.66631,0
+-111.96525,34.66144,0
+-111.96515,34.66083,0
+-111.9578,34.65207,0
+-111.95773,34.65148,0
+-111.95317,34.64647,0
+-111.93508,34.6296,0
+-111.93414,34.62904,0
+-111.93395,34.62843,0
+-111.92878,34.62408,0
+-111.92492,34.62157,0
+-111.92325,34.62094,0
+-111.91717,34.6161,0
+-111.91278,34.61062,0
+-111.91227,34.60929,0
+-111.91009,34.60622,0
+-111.9077,34.60375,0
+-111.90301,34.60046,0
+-111.89522,34.59716,0
+-111.89068,34.59359,0
+-111.88809,34.58952,0
+-111.88666,34.58473,0
+-111.88684,34.58418,0
+-111.88563,34.58067,0
+-111.8834,34.57667,0
+-111.8824,34.57773,0
+-111.88245,34.58022,0
+-111.88112,34.58322,0
+-111.87154,34.60109,0
+-111.86924,34.60617,0
+-111.86718,34.6085,0
+-111.86454,34.60975,0
+-111.8619,34.6103,0
+-111.86141,34.60916,0
+-111.85943,34.60765,0
+-111.85852,34.60493,0
+-111.8575,34.60513,0
+-111.85326,34.60705,0
+-111.85027,34.61159,0
+-111.8429,34.6164,0
+-111.84016,34.61615,0
+-111.83879,34.61569,0
+-111.8373,34.61412,0
+-111.83563,34.61331,0
+-111.83541,34.61245,0
+-111.83599,34.61124,0
+-111.83656,34.61111,0
+-111.83759,34.6115,0
+-111.83755,34.61078,0
+-111.8381,34.61077,0
+-111.83811,34.61052,0
+-111.83755,34.61078,0
+-111.83759,34.6115,0
+-111.83656,34.61111,0
+-111.83587,34.61135,0
+-111.83538,34.61256,0
+-111.83563,34.61331,0
+-111.8373,34.61412,0
+-111.83891,34.61575,0
+-111.84038,34.61619,0
+-111.84311,34.61636,0
+-111.84505,34.61481,0
+-111.85027,34.61159,0
+-111.85326,34.60705,0
+-111.85446,34.60633,0
+-111.85839,34.60495,0
+-111.85946,34.6078,0
+-111.86134,34.60955,0
+-111.86203,34.6118,0
+-111.86747,34.60883,0
+-111.86971,34.60619,0
+-111.87186,34.60137,0
+-111.88507,34.57668,0
+-111.88707,34.57439,0
+-111.88899,34.57279,0
+-111.90363,34.56276,0
+-111.90632,34.56005,0
+-111.90765,34.55809,0
+-111.90902,34.55501,0
+-111.90978,34.54948,0
+-111.9097,34.54769,0
+-111.90847,34.54475,0
+-111.90859,34.54304,0
+-111.90971,34.54114,0
+-111.91191,34.53946,0
+-111.91377,34.53868,0
+-111.91772,34.53803,0
+-111.92197,34.53887,0
+-111.92412,34.53877,0
+-111.93012,34.53598,0
+-111.93799,34.53449,0
+-111.94228,34.53174,0
+-111.9494,34.52973,0
+-111.95225,34.53015,0
+-111.95765,34.53338,0
+-111.95997,34.53385,0
+-111.96551,34.53319,0
+-111.97155,34.53411,0
+-111.97391,34.53405,0
+-111.97759,34.53296,0
+-111.98015,34.53109,0
+-111.9972,34.50796,0
+-112.00302,34.50107,0
+-112.00447,34.49848,0
+-112.0067,34.49292,0
+-112.00822,34.4906,0
+-112.01201,34.48719,0
+-112.0186,34.48316,0
+-112.02062,34.48135,0
+-112.02218,34.47932,0
+-112.02361,34.47666,0
+-112.02528,34.47107,0
+-112.02723,34.46661,0
+-112.02931,34.46333,0
+-112.03252,34.45916,0
+-112.0337,34.45696,0
+-112.0347,34.45354,0
+-112.0352,34.44965,0
+-112.03643,34.44638,0
+-112.03807,34.44388,0
+-112.04205,34.43965,0
+-112.04457,34.43635,0
+-112.0465,34.43298,0
+-112.04907,34.42706,0
+-112.05066,34.42541,0
+-112.05265,34.42416,0
+-112.05969,34.42199,0
+-112.06266,34.42003,0
+-112.06957,34.4121,0
+-112.07192,34.40674,0
+-112.07348,34.40406,0
+-112.08394,34.39077,0
+-112.08831,34.38695,0
+-112.10144,34.37901,0
+-112.10499,34.37656,0
+-112.10916,34.37269,0
+-112.11552,34.36517,0
+-112.11666,34.36282,0
+-112.11721,34.36062,0
+-112.11761,34.34744,0
+-112.11816,34.34223,0
+-112.12492,34.31339,0
+-112.1275,34.30653,0
+-112.12821,34.30318,0
+-112.12777,34.29897,0
+-112.12453,34.28988,0
+-112.12281,34.28669,0
+-112.11932,34.28173,0
+-112.11522,34.27376,0
+-112.1145,34.27177,0
+-112.11436,34.27023,0
+-112.11465,34.26844,0
+-112.11685,34.26427,0
+-112.11732,34.26128,0
+-112.11685,34.25937,0
+-112.11472,34.25513,0
+-112.11403,34.25299,0
+-112.11378,34.24472,0
+-112.11425,34.24147,0
+-112.11481,34.23973,0
+-112.11691,34.23563,0
+-112.11723,34.23322,0
+-112.11683,34.2311,0
+-112.11545,34.22742,0
+-112.11197,34.22157,0
+-112.11141,34.21848,0
+-112.11203,34.21608,0
+-112.11311,34.21441,0
+-112.12779,34.19967,0
+-112.13101,34.19519,0
+-112.13226,34.19243,0
+-112.13311,34.18947,0
+-112.13584,34.17628,0
+-112.13768,34.1735,0
+-112.14212,34.17024,0
+-112.1438,34.16678,0
+-112.14579,34.16412,0
+-112.14614,34.16283,0
+-112.14598,34.15991,0
+-112.14665,34.15742,0
+-112.14653,34.15421,0
+-112.14692,34.15324,0
+-112.14904,34.15041,0
+-112.1497,34.14843,0
+-112.14973,34.14388,0
+-112.14836,34.1378,0
+-112.14829,34.13615,0
+-112.14902,34.13331,0
+-112.15112,34.12992,0
+-112.15123,34.12814,0
+-112.15033,34.12636,0
+-112.14775,34.12432,0
+-112.14701,34.1232,0
+-112.14674,34.12213,0
+-112.14707,34.11939,0
+-112.14683,34.11545,0
+-112.14419,34.11129,0
+-112.14443,34.10716,0
+-112.14316,34.10356,0
+-112.143,34.10122,0
+-112.14324,34.0936,0
+-112.14451,34.08888,0
+-112.14454,34.08684,0
+-112.14378,34.08451,0
+-112.14058,34.07924,0
+-112.13986,34.07581,0
+-112.14026,34.07318,0
+-112.14729,34.05267,0
+-112.1484,34.04821,0
+-112.14871,34.04444,0
+-112.1485,34.04073,0
+-112.14766,34.03669,0
+-112.14642,34.03297,0
+-112.14624,34.03128,0
+-112.14844,34.02216,0
+-112.14852,34.01933,0
+-112.14789,34.01707,0
+-112.1452,34.01161,0
+-112.13839,33.99988,0
+-112.1376,33.99804,0
+-112.13707,33.99498,0
+-112.1374,33.99057,0
+-112.1372,33.98731,0
+-112.13648,33.98412,0
+-112.13211,33.97775,0
+-112.12891,33.97388,0
+-112.12812,33.97217,0
+-112.12783,33.97013,0
+-112.12807,33.96846,0
+-112.12892,33.96653,0
+-112.13429,33.9603,0
+-112.1368,33.95657,0
+-112.13854,33.95303,0
+-112.13979,33.94934,0
+-112.14535,33.91694,0
+-112.14765,33.89059,0
+-112.1478,33.8856,0
+-112.14753,33.88113,0
+-112.14362,33.84708,0
+-112.14376,33.84352,0
+-112.14495,33.83617,0
+-112.1448,33.83036,0
+-112.14359,33.82525,0
+-112.13902,33.81258,0
+-112.1375,33.80708,0
+-112.11385,33.6948,0
+-112.11278,33.68778,0
+-112.11271,33.67984,0
+-112.11669,33.62708,0
+-112.11714,33.57778,0
+-112.11747,33.56883,0
+-112.11723,33.56599,0
+-112.1167,33.56404,0
+-112.11338,33.55794,0
+-112.11254,33.55457,0
+-112.11246,33.51315,0
+-112.11305,33.49973,0
+-112.11319,33.47457,0
+-112.11267,33.47205,0
+-112.11006,33.4657,0
+-112.10919,33.4626,0
+-112.10843,33.46165,0
+-112.10722,33.46108,0
+-112.09247,33.46157,0
+-112.08316,33.46078,0
+-112.07798,33.46146,0
+-112.07264,33.46155,0
+-112.06842,33.46223,0
+-112.06008,33.4617,0
+-112.04093,33.46179,0
+-112.03933,33.46142,0
+-112.03806,33.46044,0
+-112.03746,33.45889,0
+-112.03757,33.4513,0
+-112.03808,33.44885,0
+-112.03818,33.44139,0
+-112.03449,33.44109,0
+-112.03475,33.4398,0
+-112.03463,33.43068,0
+-112.03369,33.42965,0
+-112.03129,33.42877,0
+-112.0306,33.42789,0
+-112.02989,33.42794,0
+-112.02923,33.42738,0
+-112.02616,33.42637,0
+-112.02466,33.42554,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
